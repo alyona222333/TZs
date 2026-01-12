@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Технічне Завдання (ТЗ) для Junior Розробника - Zlata Fortuna Group</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        header {
+            background-color: #007bff;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        h1, h2, h3 {
+            color: #007bff;
+        }
+        section {
+            background-color: white;
+            margin: 20px 0;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px;
+        }
+        .direction-block {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .block {
+            background-color: #e9ecef;
+            padding: 15px;
+            margin: 10px;
+            border-radius: 5px;
+            width: 30%;
+            text-align: center;
+        }
+        .block a {
+            color: #007bff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        .warning {
+            color: red;
+            font-weight: bold;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Технічне Завдання (ТЗ) для Розробки Сайту Zlata Fortuna Group</h1>
+        <p>Для Junior Розробника. Наш поточний сайт: <a href="https://zlatamarket.zlatafortuna.com.ua/" style="color: white;">https://zlatamarket.zlatafortuna.com.ua/</a></p>
+        <p>Дата: 12 січня 2026 року</p>
+    </header>
+
+    <div class="container">
+        <section id="introduction">
+            <h2>Вступ</h2>
+            <p>Це технічне завдання описує вимоги до оновлення або створення нової версії сайту Zlata Fortuna Group. Головна мета - гарно оформити три напрямки роботи: Маркетинг, Фінанси та IT. Сайт повинен мати привабливий дизайн, швидке завантаження (оптимізувати зображення та елементи для швидкого рендерингу), і чітку структуру з головною сторінкою та окремими сторінками для послуг.</p>
+            <p class="warning">Важливо: Ціни ніде не ставимо на сайті! Всі послуги описуються без вказівки вартості.</p>
+            <p>Дизайн повинен бути сучасним, responsivе (адаптивним для мобільних пристроїв), з швидким завантаженням. Використовуй легкі зображення, мініфікуй CSS/JS, і уникай важких елементів, щоб сайт не "грузиився" довго.</p>
+        </section>
+
+        <section id="main-page">
+            <h2>Структура Головної Сторінки</h2>
+            <p>Головна сторінка повинна бути "гарно упакованою": з хедером (логотип, меню), основним контентом з блоками для трьох напрямків, і футером. Блоки напрямків розміщуються горизонтально або в грідах, з переходами на окремі сторінки послуг.</p>
+            <p>Приклад розміщення блоків (симуляція):</p>
+            <div class="direction-block">
+                <div class="block">
+                    <h3>Маркетинг</h3>
+                    <p>Комплексні рішення для цифрового маркетингу та просування.</p>
+                    <a href="/marketing">Перейти до послуг →</a>
+                </div>
+                <div class="block">
+                    <h3>Фінанси</h3>
+                    <p>Розробка бізнес-планів та фінансові консультації.</p>
+                    <a href="/finances">Перейти до послуг →</a>
+                </div>
+                <div class="block">
+                    <h3>IT</h3>
+                    <p>Розробка програмного забезпечення та цифрові трансформації.</p>
+                    <a href="/it">Перейти до послуг →</a>
+                </div>
+            </div>
+            <p>Додатково на головній: слайдер з ключовими перевагами, контактна форма, і посилання на соціальні мережі.</p>
+        </section>
+
+        <section id="services-pages">
+            <h2>Окремі Сторінки для Послуг</h2>
+            <p>Кожна сторінка напрямку повинна мати список послуг у вигляді карток або списків, з описами. Кожна послуга - це блок з назвою, описом і кнопкою "Замовити" або "Отримати пропозицію".</p>
+
+            <h3>Сторінка Фінанси (/finances)</h3>
+            <ul>
+                <li><strong>Business Plan Development</strong>: Професійна розробка бізнес-планів відповідно до міжнародних стандартів UNIDO та EBRD.</li>
+                <ul>
+                    <li>Basic Package: UNIDO Standard (optimized) - Executive project summary, Structured business concept description, Market opportunity analysis, Strategic SWOT analysis, Operational production plan, Organizational management structure, Investment strategy, Financial modeling, Economic efficiency assessment.</li>
+                    <li>Recommended Extended Package: UNIDO, EBRD Standard (complete) - Detailed executive summary, Comprehensive business model description, In-depth market analysis, Competitive analysis and positioning, Multi-factor SWOT analysis, Marketing strategy and promotion plan, Detailed production and technology plan, Complete organizational structure with HR plan, Investment plan with calendar schedule, Comprehensive financial planning.</li>
+                    <li>Premium Package: UNIDO, EBRD Standard (expert level) - Strategic executive summary, Comprehensive business ecosystem description, Expert market potential assessment, Strategic competitive analysis, Integrated marketing strategy, Optimized production and logistics plan, Organizational design with job descriptions, Investment plan with Gantt chart, Complete financial modeling with forecasts, Risk analysis and project sensitivity.</li>
+                </ul>
+                <li><strong>Additional Services</strong>:</li>
+                <ul>
+                    <li>Market Analysis: Comprehensive market research, competitive landscape analysis, target audience segmentation, and market potential assessment using modern analytical methodologies.</li>
+                    <li>Marketing Research: Professional quantitative and qualitative research, focus groups, in-depth interviews, omnichannel consumer surveys, and behavioral customer experience analysis.</li>
+                    <li>Financial Analysis: Strategic financial planning, investment project analysis, business valuation, cash flow optimization, and performance management system development.</li>
+                    <li>Strategic Planning: Corporate development strategy development, crisis management, business process restructuring, digital transformation strategies, and change management.</li>
+                    <li>Export Support: Strategic support for entering international markets, export potential analysis, international trade strategy development, and foreign economic activity support.</li>
+                    <li>Investment Support: Investment memorandum preparation, independent business valuation, deal structuring, investor presentation development, and investment process support.</li>
+                    <li>Grant Support: Professional support in obtaining grant funding, preparation of applications for international business support programs and innovative projects.</li>
+                    <li>Digital Analytics: Comprehensive digital presence audit, online channel effectiveness analysis, digital strategy optimization, and performance marketing analysis.</li>
+                    <li>Research Services: Professional telephone research, mystery shopping, customer database updates, NPS customer satisfaction research, and qualitative interviews.</li>
+                </ul>
+            </ul>
+
+            <h3>Сторінка Маркетинг (/marketing)</h3>
+            <ul>
+                <li><strong>Digital Marketing</strong>: Digital Marketing Strategy Development, Franchise Digital Marketing, Enterprise Digital Marketing.</li>
+                <li><strong>Pay Per Click (PPC) Marketing</strong>: Search Engine Marketing (SEM), Google Ads Management, YouTube Ads Management, Programmatic Advertising, Franchise PPC.</li>
+                <li><strong>Link Building</strong>: Digital PR Outreach, HARO Link Building.</li>
+                <li><strong>eCommerce Marketing</strong>: eCommerce SEO, eCommerce PPC, eCommerce Optimization, Shopify SEO, Shopify Web Design, eCommerce Web Design.</li>
+                <li><strong>Search Engine Optimization (SEO)</strong>: Franchise SEO, Enterprise SEO, SEO Audits, Franchise SEO Audit, Enterprise SEO Audit.</li>
+                <li><strong>Social Media Marketing</strong>: Social Media Management, Social Media Brand Management, Social Media Franchising, Corporate Social Media.</li>
+                <li><strong>Media Production</strong>: Video Production, Video Testimonial Services, Product Photography Services, Drone Video and Photography Services.</li>
+                <li><strong>Online Marketplace Marketing</strong>: Amazon Marketing Services, Amazon SEO, Amazon Advertising/PPC, Amazon Storefront & Branding, Amazon Seller Consulting, Amazon Posts Management.</li>
+                <li><strong>CRO Services</strong>: CRO Audits, User Experience Testing, User Behavior Analytics.</li>
+                <li><strong>Social Media Advertising</strong>: Facebook, LinkedIn, Twitter, Instagram.</li>
+                <li><strong>Web Design & Development</strong>: Branding Services, Custom Website Design, WordPress Website Design, Website Hosting, ADA Compliance Services.</li>
+                <li><strong>Content Marketing</strong>: SEO Content Writing, Copywriting Services, Translation Services, Email Marketing Services, Outbound Marketing.</li>
+                <li><strong>Reputation Management</strong>: Reputation Management Software, Reputation Repair, Social Media Reputation Management, White Label Reputation Management.</li>
+                <li><strong>Review Generation</strong>: Review Monitoring, Review Response, Review Widget, Review Checker.</li>
+                <li><strong>Digital intelligence</strong>: Web Analytics, Mobile App Analytics, Integrated Analytics, Google Analytics 4 Setup, CRO (Conversion Rate Optimization), UX Audit.</li>
+                <li><strong>Mobile app marketing</strong>: ASO (App Store Optimization).</li>
+                <li><strong>Consulting</strong>: Internet Marketing Consulting, DSA Outsourced Marketing Specialist, HR & Recruiting for Marketing Companies.</li>
+                <li><strong>Marketing strategy</strong>: Media planning, Marketing maintenance, Marketing audit, Strategic Consulting, Brand Development, Marketing consultation.</li>
+                <li><strong>Marketing Research</strong>: Marketing researches, Quantitative research, Qualitative research, Retail audit, Focus groups as a marketing research instrument, Mystery Shopping.</li>
+                <li><strong>Sales department optimization</strong>: Outsourcing Call Center, Building a Sales Department, Auditing a Sales Department, Developing and Implementing Sales Scripts.</li>
+                <li><strong>AI Search Optimization</strong>: Google’s AI Overviews, ChatGPT (400M+ weekly users!), Google Gemini, Microsoft Copilot, Claude AI, Perplexity AI.</li>
+                <li><strong>Omnichannel Services</strong>: Amazon Management Services, Omnichannel Marketplace Management, Creative Services and Brand Content, Shopify & DTC Brand Acceleration, Logistics, Operations and Fulfillment Strategy.</li>
+                <li><strong>Email Marketing Services</strong>: Email Newsletter Blasts, Email Design & CopyList Maintenance, Monthly Reporting.</li>
+                <li><strong>AI & Automation</strong>: Al Bot Development, Al Development, CRM System, Dynamic Web Content, Inbound Marketing, Marketing Automation.</li>
+                <li><strong>Influencer Marketing</strong>: Brand-Aligned Influencer Selection, Custom Content for Social Platforms, Authentic Voices, Real Audiences.</li>
+                <li><strong>Sales Enablement</strong>: Sales Funnel Development, Conversion Rate Optimization, User Engagement Improvement.</li>
+                <li><strong>Local Reputation Management</strong>: Google Local Listing Management, Review Campaign Management, Local Citation Management.</li>
+                <li><strong>Website gamification</strong>: Mini-tests with AI product selection, Script development, Games on the site.</li>
+            </ul>
+
+            <h3>Сторінка IT (/it)</h3>
+            <p>Послуги розділені за регіонами, але на сайті описувати без цін. Використовуй таблиці для чіткості.</p>
+            <h4>🇺🇦 Україна</h4>
+            <ul>
+                <li>Discovery Phase / бізнес-аналіз: Укладення вимог, архітектура.</li>
+                <li>Product Audit: Аудит коду, UX/UI, архітектури.</li>
+                <li>Digital Transformation: Стратегія + план трансформації.</li>
+                <li>UX-дослідження: Дослідження, wireframes, прототипи.</li>
+                <li>UI-дизайн: Інтерфейси та дизайн-системи.</li>
+                <li>Створення MVP: Зазвичай фіксована ціна проєкту.</li>
+                <li>Web Development (front/backend): Середній рівень.</li>
+                <li>Mobile Development: iOS / Android / Cross-platform.</li>
+                <li>Cloud Solutions: Архітектура, міграція (AWS/Azure/GCP).</li>
+                <li>API Integration: Інтеграції, мікросервіси.</li>
+                <li>Manual Testing (QA): Ручне тестування.</li>
+                <li>Test Automation: Автоматизація тестів.</li>
+                <li>Security Testing: Пентест, security-аудит.</li>
+                <li>DevOps / CI/CD: Інфраструктура, пайплайни.</li>
+                <li>Scalability: Архітектура під масштаб.</li>
+                <li>Technical Support: Підтримка / SLA.</li>
+                <li>Data Analytics: BI, reporting, аналітика.</li>
+                <li>AI & Machine Learning: ML-моделі, нейромережі.</li>
+            </ul>
+            <h4>🇪🇺 ЄС (Захід та Центральна Європа)</h4>
+            <ul>
+                <li>Discovery / Audit / Consulting: Глибокий аналіз.</li>
+                <li>Digital Transformation: Enterprise-проєкти.</li>
+                <li>UX/UI: Дослідження + дизайн.</li>
+                <li>MVP / Web / Mobile: Повний цикл розробки.</li>
+                <li>Cloud / Scalability: Хмарні рішення.</li>
+                <li>API Integration: Безпечні інтеграції.</li>
+                <li>QA (Manual / Automation): Тестування середнього-високого рівня.</li>
+                <li>Security Testing: Пентест + аудит.</li>
+                <li>DevOps: CI/CD, інфраструктура.</li>
+                <li>Support: 24/7 SLA.</li>
+                <li>Data Analytics: BI / аналітика даних.</li>
+                <li>AI / ML: ML-експерти.</li>
+            </ul>
+            <h4>🇺🇸 США / Північна Америка</h4>
+            <ul>
+                <li>Discovery / Audit / Consulting: Високий рівень експертизи.</li>
+                <li>Digital Transformation: Масштабні enterprise-проєкти.</li>
+                <li>UX/UI: Професійний рівень.</li>
+                <li>MVP / Web / Mobile: Широкий спектр.</li>
+                <li>Cloud Solutions: AWS/Azure експерти.</li>
+                <li>API Integration: Безпечні API.</li>
+                <li>QA: Enterprise-рівень.</li>
+                <li>Security Testing: Глибокий пентест.</li>
+                <li>DevOps: Lead DevOps.</li>
+                <li>Support: Managed support.</li>
+                <li>Data Analytics: Big Data / BI.</li>
+                <li>AI / ML: Передові рішення.</li>
+            </ul>
+            <p>Додаткові нотатки: Україна - Найкраще співвідношення ціна / якість. Підходить для швидкого запуску MVP, веб/мобільних продуктів, DevOps та середнього бізнесу. ЄС - Вибираємо, коли критична європейська локація, суворий GDPR/ISO, enterprise-якість та надійна підтримка. США - Найвища ціна, але й максимальний рівень експертизи — особливо в AI, security та масштабних enterprise-проєктах.</p>
+        </section>
+
+        <section id="design-inspiration">
+            <h2>Приклади Дизайнів</h2>
+            <p>Використовуй ці сайти як натхнення для дизайну. Забезпеч швидке завантаження: оптимізуй зображення (використовуй WebP, lazy loading), уникай важких скриптів.</p>
+            <ul>
+                <li><a href="https://www.rpa.com/">https://www.rpa.com/</a></li>
+                <li><a href="https://www.maximumflavormedia.com/san-francisco-video-production?gad_source=1&gad_campaignid=22413228613&gbraid=0AAAAADlN0B49bvusj9cglDRTRzxg_4oC6&gclid=Cj0KCQiA1JLLBhCDARIsAAVfy7imATeybBafASlvPnzKu6oiu6C0oYn6sisvnZ950E364gP4FdMaJv0aAr08EALw_wcB">https://www.maximumflavormedia.com/san-francisco-video-production</a></li>
+                <li><a href="https://www.softtrix.com/california-digital-marketing-agency/">https://www.softtrix.com/california-digital-marketing-agency/</a></li>
+                <li><a href="https://brand.co/">https://brand.co/</a></li>
+                <li><a href="https://www.austinwilliams.com/">https://www.austinwilliams.com/</a></li>
+            </ul>
+        </section>
+
+        <section id="requirements">
+            <h2>Загальні Вимоги</h2>
+            <ul>
+                <li>Технології: HTML5, CSS3, JavaScript (vanilla або з фреймворками як React для динаміки, якщо потрібно).</li>
+                <li>SEO: Додай meta-теги, alt для зображень, семантичну розмітку.</li>
+                <li>Безпека: Захисти форми від спаму (reCAPTCHA).</li>
+                <li>Тестування: Перевір на всіх пристроях, браузерах.</li>
+                <li>Термін: Обговорити з СЕО</li>
+            </ul>
+        </section>
+    </div>
+
+    <footer>
+        <p>Zlata Fortuna Group © 2026</p>
+    </footer>
+</body>
+</html>
